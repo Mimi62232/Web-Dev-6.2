@@ -1,5 +1,5 @@
 const firstName = "Stacey";
-let age = "43";
+let userAge = "43";
 let isStudent = true;
 console.log(`My name is ${firstName}, and I am ${age} years old. It is ${isStudent} that I am a student`);
 
@@ -72,3 +72,63 @@ console.log(10 + 3);  // Prediction:
 
  // When "" and + are used together the numbers come
  //together.
+
+ const isRaining = true;
+
+if (isRaining) {
+  console.log("Don't forget your umbrella!");
+} else {
+  console.log("Enjoy the sunshine!");
+}
+
+// Prediction when isRaining = true:
+// Prediction when isRaining = false:
+
+
+const score = 85;
+
+if (score >= 90) {
+  console.log("A");
+} else if (score >= 85) {
+  console.log("B");
+} else if (score >= 80) {
+  console.log("C");
+} else if (score >=75) {
+console.log("D")
+} else (score >=70) ;{
+console.log ("E");
+}
+
+// Prediction when score = 95: (console.log("Z")?
+
+const temp = 75;
+const isSunny = true;
+
+ if (temp > 70 && isSunny) {
+   console.log("Great day for a walk!"); // Logs?Great day for a walk
+ }
+
+ if (temp > 90 || isSunny) {
+   console.log("At least one is true."); // Logs?At least one is true
+}
+
+ if (temp > 90 && isSunny) {
+   console.log("Both must be true."); // Logs?Both must be true
+ }
+
+//- 0–11 → `"Good morning!"`
+//- 12–17 → `"Good afternoon!"`
+//- 18–23 → `"Good evening!"`
+
+
+let hour = 14;
+
+ if (hour >= 0 && hour >= 11) {
+   console.log("Good Morning!");
+ } else if (hour >=12 && hour >= 17) {
+   console.log("Good Afternoon!");
+ } else if (hour >=18 && hour >=23) {
+   console.log("Good Evening!");
+ } else (hour>= 24);{
+   console.log("Invalid hour");
+ }
