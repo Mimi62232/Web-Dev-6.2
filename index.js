@@ -45,14 +45,30 @@ console.log(greeting);  // "Hello World!"
 //It shows up different because above
 // above const original = greeting, it says
 //let greeting = "Hello" 
- //  //  Why is it different?
+// Why is it different
+// Because we changed the value of greeting.
 
 // Did the string "Hello" change, or was a new string created?
-// Answer:
+// Answer:Yes it changed we added "World"
 
 // Why does `original` still hold "Hello"? Explain using references.
-// Answer:let age=30, when "thirty" is entered typeof comes
-// back a string.
+// Answer: Because we added greeting + original to create greeting (again).
 
 
+console.log(10 + 3);  // Prediction:
+ console.log(10 - 3);  // Prediction:7
+ console.log(10 * 3);  // Prediction:30
+ console.log(10 / 3);  // Prediction:3.333333
+ console.log(10 % 3);    // Prediction: 1 the % act as a remainder placeholder?)
+ 
+ 
+ console.log(10+5)
 
+ console.log("5" + 5);     // Prediction:  Type:55
+ console.log("5" * 2);     // Prediction:  Type:10
+ console.log("5" - 2);     // Prediction:  Type:3
+ console.log(true + 1);    // Prediction:  Type:2
+ console.log("hello" * 2); // Prediction:  Type:Nan
+
+ // When "" and + are used together the numbers come
+ //together.
