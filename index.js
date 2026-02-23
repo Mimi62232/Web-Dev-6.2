@@ -26,5 +26,14 @@ console.log(typeof undefined);   // Prediction: undefined
 console.log(typeof null);        // Prediction: null
 
 
+let age = 30;
+console.log(typeof age);
 
+age = "thirty";
+console.log(typeof age);
 
+// What this illustrates is how Javascript 
+// is lax when it comes to coding. Even though
+//type of would come back as a number with the
+//let age=30, when "thirty" is entered typeof comes
+// back a string.
