@@ -35,5 +35,24 @@ console.log(typeof age);
 // What this illustrates is how Javascript 
 // is lax when it comes to coding. Even though
 //type of would come back as a number with the
-//let age=30, when "thirty" is entered typeof comes
+//let greeting = "Hello";
+const original = greeting;
+
+greeting = greeting + ", World!";
+
+console.log(greeting);  // "Hello World!"
+ console.log(original); // "Hello"
+//It shows up different because above
+// above const original = greeting, it says
+//let greeting = "Hello" 
+ //  //  Why is it different?
+
+// Did the string "Hello" change, or was a new string created?
+// Answer:
+
+// Why does `original` still hold "Hello"? Explain using references.
+// Answer:let age=30, when "thirty" is entered typeof comes
 // back a string.
+
+
+
